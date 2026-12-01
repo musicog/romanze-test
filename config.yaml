@@ -1,0 +1,43 @@
+schema_version: 3
+campaign:
+  name: "romanze-test"
+  title: "Romanze ohne Opuszahl"
+  description: "Clara Schumann - Romanze ohne Opuszahl"
+  instigator: "5521800"
+  repo_id: 1479365594
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "staging"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.jpg"
+    - "sources/img/02.jpg"
+  header:
+    title: "Romanze in A minor, WoO 28"
+    composer: "Clara Schumann"
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "omr-instruments"
+    path: "sources/piece-01/score.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 3789, lry: 2640 }
+      - { surface: 2, ulx: 0, uly: 0, lrx: 3735, lry: 2678 }
+    header:
+      title: "Romanze in A minor, WoO 28"
+      composer: "Clara Schumann"
+fragmentation:
+  strategy: "by-piece"
+validation:
+  required_validations: 1
+  pass_threshold: 1
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10
